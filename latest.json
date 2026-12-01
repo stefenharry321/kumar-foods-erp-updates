@@ -1,6 +1,6 @@
 {
-  "version": "3.5.8",
-  "title": "KUMAR FOODS ERP 3.5.8",
-  "notes": "Wheat Purchase में Freight (+/-) के साथ save करने की समस्या ठीक। Print में नाम, account number और report type से search जोड़ा। Settings में एक ही Wi-Fi पर phone browser से ERP Lock/Unlock की सुविधा जोड़ी।",
-  "url": "https://github.com/stefenharry321/kumar-foods-erp-updates/releases/download/v3.5.8/KumarFoodsERP_Setup_3.5.8.exe"
+  "version": "3.5.9",
+  "title": "KUMAR FOODS ERP 3.5.9 — Performance Update",
+  "notes": "Performance update: faster startup data parsing, improved paging for Purchase/Wheat Stock/Ledger/Bank/Receipt registers, lighter report processing and PDF preview. Existing ERP interface and accounting/database rules are preserved. Please back up office data before installing.",
+  "url": "https://github.com/stefenharry321/kumar-foods-erp-updates/releases/download/v3.5.9/Kumar_Foods_ERP_Setup_v3.5.9.exe"
 }
