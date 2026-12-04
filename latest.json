@@ -1,6 +1,6 @@
 {
-  "version": "3.5.9",
-  "title": "KUMAR FOODS ERP 3.5.9 — Performance Update",
-  "notes": "Performance update: faster startup data parsing, improved paging for Purchase/Wheat Stock/Ledger/Bank/Receipt registers, lighter report processing and PDF preview. Existing ERP interface and accounting/database rules are preserved. Please back up office data before installing.",
-  "url": "https://github.com/stefenharry321/kumar-foods-erp-updates/releases/download/v3.5.9/Kumar_Foods_ERP_Setup_v3.5.9.exe"
+  "version": "4.0.0",
+  "title": "Kumar Foods ERP v4.0.0",
+  "notes": "Purchase Register se seedha slip preview, print aur WhatsApp PDF. Profit & Loss report aur stock balance report mein sudhar. App khuli hone par automatic update check.",
+  "url": "https://github.com/stefenharry321/kumar-foods-erp-updates/releases/download/v4.0.0/Kumar_Foods_ERP_Setup_v4.0.0.exe"
 }
