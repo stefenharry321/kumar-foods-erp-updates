@@ -1,6 +1,6 @@
 {
-  "version": "4.0.0",
-  "title": "Kumar Foods ERP v4.0.0",
-  "notes": "Purchase Register se seedha slip preview, print aur WhatsApp PDF. Profit & Loss report aur stock balance report mein sudhar. App khuli hone par automatic update check.",
-  "url": "https://github.com/stefenharry321/kumar-foods-erp-updates/releases/download/v4.0/Kumar_Foods_ERP_Setup_v4.0.0.exe"
+  "version": "4.2.0",
+  "title": "Kumar Foods ERP v4.2.0",
+  "notes": "Purchase Register se seedha purchase slip preview, print aur supplier ko WhatsApp PDF bhejne ki suvidha.",
+  "url": "https://github.com/stefenharry321/kumar-foods-erp-updates/releases/download/v4.2.0/Kumar_Foods_ERP_Setup_v4.2.0.exe"
 }
