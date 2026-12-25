@@ -1,6 +1,6 @@
 {
   "version": "5.0.1",
   "title": "Kumar Foods ERP 5.0.1",
-  "notes": "One automatic prompt per version and automatic restart after a successful ERP update. Save your work and back up your data first.",
+  "notes": "Save your work and back up your ERP data before updating. ERP should reopen after installation. Check Settings > Software Status for version 5.0.1. If the previous version still opens, use Settings > Check for Update.",
   "url": "https://github.com/stefenharry321/kumar-foods-erp-updates/releases/download/v5.0.1/Kumar_Foods_ERP_Setup_v5.0.1.exe"
 }
